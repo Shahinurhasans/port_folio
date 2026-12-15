@@ -77,10 +77,10 @@
           <span id="typing-text"></span><span class="cursor">|</span>
         </h2>
         <p class="hero-summary">
-          Early-career AI researcher and ECE graduate from KUET with a strong foundation in
-          Human-Computer Interaction (HCI), Human-Centered AI, Multimodal Systems, Agentic AI,
-          and Retrieval-Augmented Generation (RAG). I build user-centered intelligent systems,
-          interactive LLM workflows, and compliant enterprise AI automation.
+          Early-career AI engineer and ECE graduate from KUET, building agentic AI systems,
+          intelligent automation pipelines and multi-agent LLM workflows. I design autonomous
+          agents with tool use, planning and reflection, and ship compliant, human-in-the-loop
+          enterprise AI automation that delivers measurable operational impact.
         </p>
         <div class="hero-buttons">
           <a href="assets/resume/updated_CV_Shahinur_Hasan.pdf" class="btn btn-primary ripple" download>Download CV</a>
@@ -144,9 +144,10 @@
             research ideas into accessible, dependable tools.
           </p>
           <p>
-            Currently, I am focused on advancing interdisciplinary Human-Computer Interaction
-            (HCI) research, multi-agent workflows with Model Context Protocol (MCP), and
-            trustworthy, human-centered AI for healthcare and industrial safety.
+            Currently, I am focused on agentic AI and intelligent automation: designing
+            autonomous agents with tool use, planning and reflection, multi-agent workflows
+            with Model Context Protocol (MCP), and scalable systems that automate complex
+            decision workflows while keeping a human in the loop.
           </p>
 
           <div class="about-info-grid">
@@ -163,7 +164,7 @@
             <p>AI/ML &amp; Systems Projects</p>
           </div>
           <div class="stat-card">
-            <h3><span class="counter" data-target="6">0</span></h3>
+            <h3><span class="counter" data-target="7">0</span></h3>
             <p>Certifications</p>
           </div>
           <div class="stat-card">
@@ -240,7 +241,8 @@
             <h3>Summer Intern, Electrical Safety &amp; AI Automation</h3>
             <p class="timeline-org">Kontoor Brands, Inc. (Lee, Wrangler, Helly Hansen)</p>
             <ul class="timeline-list">
-              <li><strong>Electrical Safety Reviewer Agent:</strong> Architected a multimodal AI compliance agent and Power Automate workflow to automate factory Corrective Action Plan (CAP) electrical-safety audits. Engineered checkpoint normalization and evidence-matching logic to evaluate factory remediation PDFs (multi-location photos and multilingual inspection reports) against electrical safety standards, classify findings (Accepted, Unaccepted, In Progress, Internal Review, or Onsite Verification) with actionable engineering feedback, and automate verified write-back to CAP Excel sheets (Python/openpyxl) and Smartsheet via Data Shuttle.</li>
+              <li><strong>AI-Enabled Electrical Safety Non-Conformity Detection &amp; Remediation Project:</strong> Built an end-to-end AI evidence-review pipeline on Microsoft 365 Copilot Studio and Power Automate (standard connectors only, within company DLP and AI policy) automating factory Corrective Action Plan (CAP) electrical-safety audits. Ingested Smartsheet records into Excel, auto-packaged multilingual SharePoint evidence into per-checkpoint PDFs, and ran a Copilot agent with an ES checkpoint knowledge base plus reflection and tone passes to assign status (Accepted, Unaccepted, In Progress, Onsite Verification, Internal Review) with actionable remediation comments, returning reviewer-verified results to Smartsheet via Data Shuttle.</li>
+              <li><strong>Impact:</strong> Cut evidence review from ~5 min to ~0.8 min per checkpoint (~83% reduction) at 90%+ agent accuracy, with a CLS reviewer verifying every row; piloted across 111 factories.</li>
               <li><strong>Executive Inbox Agent:</strong> Designed and built a Microsoft Copilot Studio agent with Power Automate (standard connectors) for a VP-level executive that filters incoming Outlook emails, retrieves context from prior correspondence and calendar events, classifies messages as Respond, Delegate, or FYI, assigns priority and deadlines, and drafts replies. Integrated Teams approval cards and a SharePoint audit log to enforce human-in-the-loop review, ensuring no message is sent without explicit approval.</li>
             </ul>
           </div>
@@ -348,9 +350,9 @@
           </div>
           <div class="project-body">
             <h3>Electrical Safety Reviewer Agent</h3>
-            <p class="project-desc">Multimodal AI compliance agent and Power Automate workflow evaluating factory CAP electrical-safety evidence PDFs and automating verified write-back to CAP Excel sheets and Smartsheet via Data Shuttle.</p>
+            <p class="project-desc">End-to-end AI evidence-review pipeline on Microsoft 365 Copilot Studio and Power Automate that reviews factory CAP electrical-safety evidence, assigns status with remediation comments, and returns reviewer-verified results to Smartsheet. ~83% less review time at 90%+ accuracy.</p>
             <div class="project-tech">
-              <span>Python</span><span>openpyxl</span><span>Power Automate</span><span>Smartsheet</span><span>Multimodal AI</span>
+              <span>Copilot Studio</span><span>Power Automate</span><span>SharePoint</span><span>Smartsheet</span><span>Agentic AI</span>
             </div>
             <button class="btn btn-small btn-outline read-more-btn" data-target="modal-cap-reviewer">Read More</button>
           </div>
@@ -564,17 +566,18 @@
   <div class="project-modal" id="modal-cap-reviewer">
     <button class="modal-close">&times;</button>
     <h3>Electrical Safety Reviewer Agent</h3>
-    <p><strong>Description:</strong> Multimodal AI compliance agent and Power Automate workflow built to automate factory Corrective Action Plan (CAP) electrical-safety audits and sync verified results to Smartsheet.</p>
+    <p><strong>Description:</strong> End-to-end AI evidence-review pipeline built on Microsoft 365 Copilot Studio and Power Automate to automate factory Corrective Action Plan (CAP) electrical-safety audits, using standard connectors only and operating within company DLP and AI policy.</p>
     <h4>Features</h4>
     <ul>
-      <li>Normalizes varied ES checkpoint codes across CAP Excel rows, PDF filenames, and photo labels</li>
-      <li>Evaluates multi-location remediation photographs and summarizes non-English inspection reports</li>
-      <li>Classifies findings across five statuses (Accepted, Unaccepted, In Progress, Internal Review, Onsite Verification) with clear engineering feedback</li>
-      <li>Performs verified write-back to CAP Excel sheets (Python/openpyxl) and syncs with Smartsheet via Data Shuttle</li>
+      <li>Ingests Smartsheet CAP records into Excel via Power Automate, skipping already-accepted rows</li>
+      <li>Auto-packages multilingual SharePoint evidence (photos and PDFs) into one labelled PDF per checkpoint</li>
+      <li>Runs a Copilot agent with an ES checkpoint knowledge base, plus reflection and tone passes, to assign status (Accepted, Unaccepted, In Progress, Onsite Verification, Internal Review) with actionable remediation comments</li>
+      <li>Keeps a human in the loop: a CLS reviewer validates and corrects every row before Data Shuttle returns results to Smartsheet and notifies the factory</li>
+      <li>Cut evidence review from ~5 min to ~0.8 min per checkpoint (~83% reduction) at 90%+ agent accuracy; piloted across 111 factories</li>
     </ul>
     <h4>Workflow</h4>
     <div class="workflow-steps">
-      <span>CAP Excel + PDFs</span>→<span>ES Normalization</span>→<span>Multimodal AI Review</span>→<span>openpyxl Write-Back</span>→<span>Smartsheet Sync</span>
+      <span>Smartsheet → Excel</span>→<span>SharePoint Evidence PDF</span>→<span>Copilot Agent Review</span>→<span>Human Verification</span>→<span>Data Shuttle Sync</span>
     </div>
   </div>
 
@@ -834,6 +837,16 @@
           <h3>Sequence Models</h3>
           <p>Coursera &middot; DeepLearning.AI (Continued)</p>
           <p style="margin-top: 10px; font-size: 0.8rem;">RNNs, LSTMs, GRUs, Attention Mechanisms, and NLP pipelines with TensorFlow and Python.</p>
+        </div>
+
+        <div class="cert-card glass-card tilt-card" data-aos="zoom-in" data-aos-delay="600">
+          <div class="cert-icon">🛡️</div>
+          <h3>AI Safety and Ethics</h3>
+          <p>DataCamp</p>
+          <p style="margin-top: 10px; font-size: 0.8rem;">LLM hallucination and sycophancy, algorithmic bias and fairness, AI privacy and security, and accountability and governance.</p>
+          <div class="cert-links">
+            <a href="https://www.datacamp.com/courses/ai-safety-and-ethics" target="_blank" rel="noopener">Course</a>
+          </div>
         </div>
       </div>
     </div>
