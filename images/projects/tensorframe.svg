@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="TensorFrame: a DataFrame with a tensor column feeding a PyTorch DataLoader">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="#070D1A"/>
+
+  <text x="40" y="62" fill="#FFFFFF" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="700">TensorFrame</text>
+  <text x="40" y="88" fill="#94A3B8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">Arrow-backed tensor columns for pandas</text>
+
+  <!-- DataFrame -->
+  <g font-family="Consolas, Menlo, monospace" font-size="12">
+    <rect x="40" y="120" width="300" height="190" rx="10" fill="#0F172A" stroke="#1E293B"/>
+    <rect x="40" y="120" width="300" height="32" rx="10" fill="#111C33"/>
+    <rect x="40" y="140" width="300" height="12" fill="#111C33"/>
+    <text x="56" y="141" fill="#94A3B8">id</text>
+    <text x="110" y="141" fill="#94A3B8">age</text>
+    <text x="172" y="141" fill="#22D3EE">features (1024-D)</text>
+
+    <g fill="#CBD5E1">
+      <text x="56" y="180">0</text><text x="110" y="180">42</text>
+      <text x="56" y="215">1</text><text x="110" y="215">35</text>
+      <text x="56" y="250">2</text><text x="110" y="250">61</text>
+      <text x="56" y="285">3</text><text x="110" y="285">28</text>
+    </g>
+
+    <g fill="url(#accent)">
+      <rect x="172" y="168" width="150" height="16" rx="3" opacity="0.9"/>
+      <rect x="172" y="203" width="150" height="16" rx="3" opacity="0.75"/>
+      <rect x="172" y="238" width="150" height="16" rx="3" opacity="0.6"/>
+      <rect x="172" y="273" width="150" height="16" rx="3" opacity="0.45"/>
+    </g>
+    <g stroke="#070D1A" stroke-width="2">
+      <line x1="202" y1="166" x2="202" y2="291"/>
+      <line x1="232" y1="166" x2="232" y2="291"/>
+      <line x1="262" y1="166" x2="262" y2="291"/>
+      <line x1="292" y1="166" x2="292" y2="291"/>
+    </g>
+  </g>
+
+  <!-- Arrow -->
+  <path d="M356 215 H404" stroke="#3B82F6" stroke-width="3" fill="none"/>
+  <path d="M402 207 L414 215 L402 223 Z" fill="#3B82F6"/>
+
+  <!-- Tensor output -->
+  <g font-family="Consolas, Menlo, monospace" font-size="12">
+    <rect x="426" y="150" width="134" height="130" rx="10" fill="#0F172A" stroke="#1E293B"/>
+    <g fill="url(#accent)">
+      <rect x="456" y="186" width="64" height="64" rx="4" opacity="0.35"/>
+      <rect x="448" y="178" width="64" height="64" rx="4" opacity="0.6"/>
+      <rect x="440" y="170" width="64" height="64" rx="4"/>
+    </g>
+    <text x="440" y="268" fill="#CBD5E1">torch.Tensor</text>
+  </g>
+
+  <!-- Install line -->
+  <rect x="40" y="334" width="520" height="38" rx="8" fill="#0F172A" stroke="#1E293B"/>
+  <text x="58" y="358" font-family="Consolas, Menlo, monospace" font-size="14" fill="#94A3B8"><tspan fill="#22D3EE">$</tspan> pip install tensorframe</text>
+</svg>

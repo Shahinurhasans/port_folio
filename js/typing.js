@@ -7,11 +7,11 @@
   if (!el) return;
 
   const roles = [
-    'AI Engineer',
+    'AI Automation Engineer',
+    'Data Scientist',
     'Machine Learning Engineer',
-    'Agentic AI & Automation Engineer',
-    'Human-Centered & Biomedical AI Researcher',
-    'LLM Developer'
+    'Workflow Automation Developer',
+    'LLM Agent Developer'
   ];
 
   let roleIndex = 0;

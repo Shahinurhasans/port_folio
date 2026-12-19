@@ -1,44 +1,36 @@
-# Md. Shahinur Hasan - Portfolio
+# Md. Shahinur Hasan: Portfolio
 
-A premium, dark-themed personal portfolio built with vanilla HTML, CSS, and JavaScript - no frameworks. Designed to showcase AI/ML engineering experience, education, projects, publications, certifications, and achievements.
+Personal portfolio for AI automation, data science and machine learning roles.
 
-## Structure
+**Live site:** https://shahinurhasans.github.io/port_folio/
+
+## Contents
+
+- Experience: AI automation at Kontoor Brands (Copilot Studio, Power Automate, SharePoint, Smartsheet)
+- Skills: automation, data science, machine learning, generative AI and MLOps
+- Projects: automation agents, ML pipelines, an open-source PyPI package, RAG and search systems
+- Kaggle competitions, education, publications, certifications and achievements
+
+## Built with
+
+Plain HTML, CSS and JavaScript, with no framework and no build step.
 
 ```
-portfolio/
-├── index.html
-├── css/
-│   ├── style.css
-│   ├── responsive.css
-│   └── animations.css
-├── js/
-│   ├── main.js
-│   ├── animations.js
-│   ├── particles.js
-│   ├── typing.js
-│   ├── projects.js
-│   └── utils.js
-├── images/
-│   ├── profile.jpg
-│   ├── background/
-│   ├── certificates/
-│   ├── projects/
-│   ├── publications/
-│   ├── experience/
-│   └── icons/
-└── assets/
-    ├── resume/Shahinur_Hasan_CV.pdf
-    ├── fonts/
-    └── documents/
+index.html        page content
+css/              base styles, animations, responsive breakpoints
+js/               typing effect, particles, scroll animations, project filters and modals
+images/           profile, project, certificate and publication images
+assets/resume/    downloadable CV
 ```
 
-## Setup
+## Run locally
 
-1. Add a profile photo at `images/profile.jpg`.
-2. Add project screenshots to `images/projects/` (see filenames referenced in `index.html`).
-3. Add your CV PDF at `assets/resume/Shahinur_Hasan_CV.pdf`.
-4. Update social links (GitHub/LinkedIn) in `index.html`.
+```bash
+python -m http.server 8000
+```
 
-## Deployment (GitHub Pages)
+Then open http://localhost:8000.
 
-Push this folder to a GitHub repository and enable GitHub Pages on the `main` branch - all paths are relative, so no build step is required.
+## Deployment
+
+GitHub Pages serves the `main` branch. All paths are relative, so pushing to `main` publishes the site.
